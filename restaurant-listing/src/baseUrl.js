@@ -1,0 +1,1 @@
+export  const base_url="https://restaurant-menu-eqxs.onrender.com"
